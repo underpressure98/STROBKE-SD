@@ -1,0 +1,55 @@
+{
+  "name": "@strobe/sdk",
+  "version": "0.8.0-beta",
+  "description": "Open-source framework for building multi-agent automation pipelines on EVM chains",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./plugin": {
+      "import": "./dist/plugins/base.mjs",
+      "types": "./dist/plugins/base.d.ts"
+    }
+  },
+  "bin": {
+    "strobe": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/core/index.ts src/cli/index.ts --format esm,cjs --dts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "cli": "tsx src/cli/index.ts",
+    "cli:dev": "tsx watch src/cli/index.ts",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ethers": "^6.9.2",
+    "axios": "^1.6.7",
+    "zod": "^3.22.4",
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "cron-parser": "^4.9.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "hardhat": "^2.19.4",
+    "tsx": "^4.7.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "license": "MIT",
+  "homepage": "https://strobe-sdk.xyz",
+  "repository": { "type": "git", "url": "https://github.com/strobe-sdk/strobe-sdk" },
+  "keywords": ["pipeline", "automation", "ai-agents", "multi-agent", "evm", "base", "blockchain", "ai-agents"]
+}

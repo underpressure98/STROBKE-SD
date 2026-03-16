@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#010a10"/>
+      <stop offset="60%" style="stop-color:#020d16"/>
+      <stop offset="100%" style="stop-color:#04111c"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00cfff"/>
+      <stop offset="100%" style="stop-color:#40e0ff"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00cfff;stop-opacity:0"/>
+      <stop offset="25%" style="stop-color:#00cfff;stop-opacity:1"/>
+      <stop offset="75%" style="stop-color:#40e0ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#40e0ff;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1f2e;stop-opacity:0.95"/>
+      <stop offset="100%" style="stop-color:#020d16;stop-opacity:0.7"/>
+    </linearGradient>
+    <linearGradient id="nodeHL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00cfff;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#00cfff;stop-opacity:0.08"/>
+    </linearGradient>
+    <filter id="tightGlow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="ambientCyan">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="630"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+
+    <!-- Ambient glow -->
+    <ellipse cx="160" cy="160" rx="320" ry="220" fill="#00cfff" opacity="0.03" filter="url(#ambientCyan)"/>
+    <ellipse cx="950" cy="450" rx="280" ry="200" fill="#0088bb" opacity="0.04" filter="url(#ambientCyan)"/>
+    <ellipse cx="600" cy="320" rx="400" ry="180" fill="#004466" opacity="0.03" filter="url(#ambientCyan)"/>
+
+    <!-- Dot grid -->
+    <g opacity="0.09" fill="#00cfff">
+      <circle cx="100" cy="100" r="1.2"/><circle cx="200" cy="100" r="1.2"/><circle cx="300" cy="100" r="1.2"/><circle cx="400" cy="100" r="1.2"/><circle cx="500" cy="100" r="1.2"/><circle cx="600" cy="100" r="1.2"/><circle cx="700" cy="100" r="1.2"/><circle cx="800" cy="100" r="1.2"/><circle cx="900" cy="100" r="1.2"/><circle cx="1000" cy="100" r="1.2"/><circle cx="1100" cy="100" r="1.2"/>
+      <circle cx="100" cy="200" r="1.2"/><circle cx="200" cy="200" r="1.2"/><circle cx="300" cy="200" r="1.2"/><circle cx="400" cy="200" r="1.2"/><circle cx="500" cy="200" r="1.2"/><circle cx="600" cy="200" r="1.2"/><circle cx="700" cy="200" r="1.2"/><circle cx="800" cy="200" r="1.2"/><circle cx="900" cy="200" r="1.2"/><circle cx="1000" cy="200" r="1.2"/><circle cx="1100" cy="200" r="1.2"/>
+      <circle cx="100" cy="300" r="1.2"/><circle cx="200" cy="300" r="1.2"/><circle cx="300" cy="300" r="1.2"/><circle cx="400" cy="300" r="1.2"/><circle cx="500" cy="300" r="1.2"/><circle cx="600" cy="300" r="1.2"/><circle cx="700" cy="300" r="1.2"/><circle cx="800" cy="300" r="1.2"/><circle cx="900" cy="300" r="1.2"/><circle cx="1000" cy="300" r="1.2"/><circle cx="1100" cy="300" r="1.2"/>
+      <circle cx="100" cy="400" r="1.2"/><circle cx="200" cy="400" r="1.2"/><circle cx="300" cy="400" r="1.2"/><circle cx="400" cy="400" r="1.2"/><circle cx="500" cy="400" r="1.2"/><circle cx="600" cy="400" r="1.2"/><circle cx="700" cy="400" r="1.2"/><circle cx="800" cy="400" r="1.2"/><circle cx="900" cy="400" r="1.2"/><circle cx="1000" cy="400" r="1.2"/><circle cx="1100" cy="400" r="1.2"/>
+      <circle cx="100" cy="500" r="1.2"/><circle cx="200" cy="500" r="1.2"/><circle cx="300" cy="500" r="1.2"/><circle cx="400" cy="500" r="1.2"/><circle cx="500" cy="500" r="1.2"/><circle cx="600" cy="500" r="1.2"/><circle cx="700" cy="500" r="1.2"/><circle cx="800" cy="500" r="1.2"/><circle cx="900" cy="500" r="1.2"/><circle cx="1000" cy="500" r="1.2"/><circle cx="1100" cy="500" r="1.2"/>
+      <circle cx="100" cy="600" r="1.2"/><circle cx="200" cy="600" r="1.2"/><circle cx="300" cy="600" r="1.2"/><circle cx="400" cy="600" r="1.2"/><circle cx="500" cy="600" r="1.2"/><circle cx="600" cy="600" r="1.2"/><circle cx="700" cy="600" r="1.2"/><circle cx="800" cy="600" r="1.2"/><circle cx="900" cy="600" r="1.2"/><circle cx="1000" cy="600" r="1.2"/><circle cx="1100" cy="600" r="1.2"/>
+    </g>
+
+    <!-- NAVBAR -->
+    <rect width="1200" height="48" fill="url(#bg)" opacity="0.96"/>
+    <rect y="48" width="1200" height="1.5" fill="url(#accentLine)" opacity="0.8"/>
+
+    <!-- Logo: [S] bracket mark -->
+    <text x="18" y="34" font-family="'Courier New', monospace" font-size="20" fill="#00cfff" font-weight="bold" filter="url(#tightGlow)">[S]</text>
+    <text x="52" y="30" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#00cfff" letter-spacing="2" filter="url(#tightGlow)">STROBE</text>
+    <text x="118" y="30" font-family="'Courier New', monospace" font-size="14" fill="#ffffff" opacity="0.35" letter-spacing="2">SDK</text>
+    <rect x="200" y="19" width="72" height="16" rx="8" fill="#00cfff" opacity="0.12" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.4"/>
+    <text x="236" y="31" font-family="monospace" font-size="8" fill="#00cfff" text-anchor="middle">v0.8.0-beta</text>
+
+    <!-- Nav tabs -->
+    <rect x="296" y="16" width="70" height="18" rx="9" fill="#00cfff" opacity="0.15" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.5"/>
+    <text x="331" y="28.5" font-family="monospace" font-size="9" fill="#00cfff" text-anchor="middle">pipelines</text>
+    <text x="416" y="28.5" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.3" text-anchor="middle">plugins</text>
+    <text x="490" y="28.5" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.3" text-anchor="middle">streams</text>
+    <text x="562" y="28.5" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.3" text-anchor="middle">deploy</text>
+
+    <!-- Right nav -->
+    <circle cx="940" cy="24" r="3.5" fill="#22c55e" filter="url(#tightGlow)"/>
+    <text x="950" y="28" font-family="monospace" font-size="9" fill="#22c55e">stable</text>
+    <rect x="998" y="13" width="44" height="22" rx="11" fill="#00cfff" opacity="0.12" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.4"/>
+    <text x="1020" y="28" font-family="monospace" font-size="9" fill="#40e0ff" text-anchor="middle">Base</text>
+    <rect x="1052" y="13" width="136" height="22" rx="4" fill="#00cfff" opacity="0.08" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.2"/>
+    <text x="1120" y="28" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7" text-anchor="middle">npm i @strobe/sdk</text>
+
+    <!-- ═══════════════════════ PIPELINE BUILDER (TOP WIDE) ═══════════════════════ -->
+    <rect x="16" y="62" width="780" height="198" rx="6" fill="url(#cardGrad)" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="16" y="62" width="780" height="32" rx="6" fill="#00cfff" opacity="0.07"/>
+    <rect x="16" y="82" width="780" height="12" fill="#00cfff" opacity="0.04"/>
+    <circle cx="34" cy="78" r="4.5" fill="#ff5f57"/>
+    <circle cx="50" cy="78" r="4.5" fill="#febc2e"/>
+    <circle cx="66" cy="78" r="4.5" fill="#28c840"/>
+    <text x="100" y="82" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7">pipeline builder · visual</text>
+    <circle cx="766" cy="78" r="3" fill="#22c55e" filter="url(#tightGlow)"/>
+    <text x="774" y="82" font-family="monospace" font-size="8" fill="#22c55e">3 running</text>
+
+    <!-- Pipeline nodes row 1: price-watcher -->
+    <text x="28" y="116" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.4" letter-spacing="1">PIPELINE · price-watcher</text>
+    <circle cx="788" cy="112" r="3.5" fill="#22c55e"/>
+
+    <!-- Node 1: TRIGGER -->
+    <rect x="28" y="122" width="98" height="52" rx="6" fill="url(#nodeHL)" stroke="#00cfff" stroke-width="1.5" stroke-opacity="0.8" filter="url(#tightGlow)"/>
+    <text x="77" y="141" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.6" text-anchor="middle" letter-spacing="1">TRIGGER</text>
+    <text x="77" y="157" font-family="'Courier New', monospace" font-size="10" fill="#40e0ff" text-anchor="middle" font-weight="bold">on_block</text>
+    <text x="77" y="168" font-family="monospace" font-size="7.5" fill="#94a3b8" text-anchor="middle">every: 10</text>
+
+    <!-- Arrow 1 -->
+    <line x1="128" y1="148" x2="156" y2="148" stroke="#00cfff" stroke-width="2" filter="url(#tightGlow)"/>
+    <polygon points="152,143 162,148 152,153" fill="#00cfff" filter="url(#tightGlow)"/>
+
+    <!-- Node 2: FETCH chainlink -->
+    <rect x="162" y="122" width="98" height="52" rx="6" fill="#00cfff" opacity="0.07" stroke="#00cfff" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="211" y="141" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle" letter-spacing="1">FETCH</text>
+    <text x="211" y="157" font-family="'Courier New', monospace" font-size="10" fill="#40e0ff" text-anchor="middle" font-weight="bold">chainlink</text>
+    <text x="211" y="168" font-family="monospace" font-size="7.5" fill="#94a3b8" text-anchor="middle">ETH/USD</text>
+
+    <!-- Arrow 2 -->
+    <line x1="262" y1="148" x2="290" y2="148" stroke="#00cfff" stroke-width="2" filter="url(#tightGlow)"/>
+    <polygon points="286,143 296,148 286,153" fill="#00cfff" filter="url(#tightGlow)"/>
+
+    <!-- Node 3: FETCH uniswap -->
+    <rect x="296" y="122" width="98" height="52" rx="6" fill="#00cfff" opacity="0.07" stroke="#00cfff" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="345" y="141" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle" letter-spacing="1">FETCH</text>
+    <text x="345" y="157" font-family="'Courier New', monospace" font-size="10" fill="#40e0ff" text-anchor="middle" font-weight="bold">uniswap</text>
+    <text x="345" y="168" font-family="monospace" font-size="7.5" fill="#94a3b8" text-anchor="middle">ETH/USDC</text>
+
+    <!-- Arrow 3 -->
+    <line x1="396" y1="148" x2="424" y2="148" stroke="#00cfff" stroke-width="2" filter="url(#tightGlow)"/>
+    <polygon points="420,143 430,148 420,153" fill="#00cfff" filter="url(#tightGlow)"/>
+
+    <!-- Node 4: AI AGENT (highlighted - active step) -->
+    <rect x="430" y="118" width="112" height="60" rx="6" fill="url(#nodeHL)" stroke="#00cfff" stroke-width="2" stroke-opacity="1" filter="url(#softGlow)"/>
+    <rect x="430" y="118" width="112" height="4" rx="6" fill="url(#cyanGrad)" opacity="0.9"/>
+    <text x="486" y="139" font-family="monospace" font-size="8" fill="#40e0ff" text-anchor="middle" letter-spacing="1">AI AGENT</text>
+    <text x="486" y="155" font-family="'Courier New', monospace" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">analyze()</text>
+    <text x="486" y="168" font-family="monospace" font-size="7.5" fill="#00cfff" text-anchor="middle">nexus-7b</text>
+
+    <!-- Arrow 4 -->
+    <line x1="544" y1="148" x2="572" y2="148" stroke="#00cfff" stroke-width="2" filter="url(#tightGlow)"/>
+    <polygon points="568,143 578,148 568,153" fill="#00cfff" filter="url(#tightGlow)"/>
+
+    <!-- Node 5: DECIDE -->
+    <rect x="578" y="122" width="98" height="52" rx="6" fill="#00cfff" opacity="0.07" stroke="#00cfff" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="627" y="141" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle" letter-spacing="1">DECIDE</text>
+    <text x="627" y="157" font-family="'Courier New', monospace" font-size="10" fill="#40e0ff" text-anchor="middle" font-weight="bold">BUY/SELL</text>
+    <text x="627" y="168" font-family="monospace" font-size="7.5" fill="#94a3b8" text-anchor="middle">/HOLD</text>
+
+    <!-- Arrow 5 -->
+    <line x1="678" y1="148" x2="706" y2="148" stroke="#00cfff" stroke-width="2" filter="url(#tightGlow)"/>
+    <polygon points="702,143 712,148 702,153" fill="#00cfff" filter="url(#tightGlow)"/>
+
+    <!-- Node 6: EMIT -->
+    <rect x="712" y="122" width="78" height="52" rx="6" fill="#22c55e" opacity="0.1" stroke="#22c55e" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="751" y="141" font-family="monospace" font-size="8" fill="#22c55e" opacity="0.7" text-anchor="middle" letter-spacing="1">EMIT</text>
+    <text x="751" y="157" font-family="'Courier New', monospace" font-size="10" fill="#22c55e" text-anchor="middle" font-weight="bold">webhook</text>
+    <text x="751" y="168" font-family="monospace" font-size="7.5" fill="#22c55e" opacity="0.7" text-anchor="middle">200 OK ✓</text>
+
+    <!-- Pipeline status bar -->
+    <line x1="24" y1="185" x2="788" y2="185" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.15"/>
+    <circle cx="32" cy="198" r="3.5" fill="#22c55e"/>
+    <text x="42" y="202" font-family="monospace" font-size="8" fill="#22c55e">running</text>
+    <text x="100" y="202" font-family="monospace" font-size="8" fill="#64748b">· price-watcher · 1,847 execs · last: 2s ago · avg 340ms · Base</text>
+    <circle cx="560" cy="198" r="3" fill="#00cfff" opacity="0.6"/>
+    <text x="570" y="202" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.6">idle</text>
+    <text x="600" y="202" font-family="monospace" font-size="8" fill="#64748b">· btc-monitor</text>
+    <circle cx="710" cy="198" r="3" fill="#fbbf24"/>
+    <text x="720" y="202" font-family="monospace" font-size="8" fill="#fbbf24">queued</text>
+    <text x="760" y="202" font-family="monospace" font-size="8" fill="#64748b">· arb-scanner</text>
+
+    <!-- ═══════════════════════ RIGHT: Plugin registry ═══════════════════════ -->
+    <rect x="812" y="62" width="372" height="198" rx="6" fill="url(#cardGrad)" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="812" y="62" width="372" height="32" rx="6" fill="#00cfff" opacity="0.07"/>
+    <circle cx="830" cy="78" r="4.5" fill="#ff5f57"/>
+    <circle cx="846" cy="78" r="4.5" fill="#febc2e"/>
+    <circle cx="862" cy="78" r="4.5" fill="#28c840"/>
+    <text x="896" y="82" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7">plugin registry · 84 total</text>
+
+    <!-- Plugin list with status bars -->
+    <g font-family="'Courier New', monospace" font-size="9.5">
+      <rect x="824" y="100" width="348" height="22" rx="3" fill="#00cfff" opacity="0.08"/>
+      <rect x="824" y="100" width="3" height="22" rx="1" fill="url(#cyanGrad)" filter="url(#tightGlow)"/>
+      <text x="834" y="115" fill="#40e0ff" font-weight="bold">@strobe/chainlink</text>
+      <text x="1056" y="115" fill="#22c55e" font-size="8">installed</text>
+      <text x="1128" y="115" fill="#64748b" font-size="8">v1.4.0</text>
+
+      <text x="834" y="139" fill="#e2e8f0">@strobe/uniswap</text>
+      <text x="1056" y="139" fill="#22c55e" font-size="8">installed</text>
+      <text x="1128" y="139" fill="#64748b" font-size="8">v2.1.3</text>
+
+      <text x="834" y="163" fill="#e2e8f0">@strobe/aave</text>
+      <text x="1056" y="163" fill="#22c55e" font-size="8">installed</text>
+      <text x="1128" y="163" fill="#64748b" font-size="8">v1.0.8</text>
+
+      <text x="834" y="187" fill="#e2e8f0">@strobe/nexus</text>
+      <text x="1056" y="187" fill="#22c55e" font-size="8">installed</text>
+      <text x="1128" y="187" fill="#64748b" font-size="8">v0.9.2</text>
+
+      <text x="834" y="211" fill="#64748b" opacity="0.7">@strobe/openai</text>
+      <text x="1056" y="211" fill="#00cfff" font-size="8" opacity="0.7">available</text>
+      <text x="1128" y="211" fill="#64748b" font-size="8">v0.3.2</text>
+
+      <text x="834" y="234" fill="#64748b" opacity="0.7">@strobe/coingecko</text>
+      <text x="1056" y="234" fill="#00cfff" font-size="8" opacity="0.7">available</text>
+      <text x="1128" y="234" fill="#64748b" font-size="8">v1.2.0</text>
+    </g>
+    <text x="824" y="254" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.35">24 certified · strobe install &lt;name&gt;</text>
+
+    <!-- ═══════════════════════ BOTTOM LEFT: Code editor ═══════════════════════ -->
+    <rect x="16" y="274" width="590" height="338" rx="6" fill="url(#cardGrad)" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="16" y="274" width="590" height="32" rx="6" fill="#00cfff" opacity="0.07"/>
+    <circle cx="34" cy="290" r="4.5" fill="#ff5f57"/>
+    <circle cx="50" cy="290" r="4.5" fill="#febc2e"/>
+    <circle cx="66" cy="290" r="4.5" fill="#28c840"/>
+    <text x="100" y="294" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7">pipeline.ts</text>
+
+    <!-- Line numbers + code -->
+    <g font-family="'Courier New', monospace" font-size="9.5">
+      <!-- Line 1 -->
+      <text x="28" y="322" fill="#00cfff" opacity="0.25" font-size="8">01</text>
+      <text x="56" y="322" fill="#94a3b8">import</text>
+      <text x="98" y="322" fill="#e2e8f0">{ Pipeline, trigger, fetch, agent, emit }</text>
+      <text x="348" y="322" fill="#94a3b8">from</text>
+      <text x="378" y="322" fill="#fbbf24">'@strobe/sdk'</text>
+
+      <!-- Line 2 blank -->
+      <text x="28" y="340" fill="#00cfff" opacity="0.25" font-size="8">02</text>
+
+      <!-- Line 3 -->
+      <text x="28" y="358" fill="#00cfff" opacity="0.25" font-size="8">03</text>
+      <text x="56" y="358" fill="#94a3b8">const</text>
+      <text x="95" y="358" fill="#40e0ff">pipeline</text>
+      <text x="148" y="358" fill="#e2e8f0">=</text>
+      <text x="158" y="358" fill="#94a3b8">new</text>
+      <text x="184" y="358" fill="#40e0ff">Pipeline</text>
+      <text x="236" y="358" fill="#e2e8f0">({</text>
+      <text x="56" y="374" fill="#94a3b8">  name:</text>
+      <text x="108" y="374" fill="#fbbf24">'price-watcher'</text>
+      <text x="56" y="390" fill="#94a3b8">  chain:</text>
+      <text x="110" y="390" fill="#fbbf24">'base'</text>
+      <text x="56" y="406" fill="#e2e8f0">})</text>
+
+      <!-- Chained .use() calls -->
+      <text x="28" y="424" fill="#00cfff" opacity="0.25" font-size="8">08</text>
+      <text x="56" y="424" fill="#e2e8f0">.</text>
+      <text x="64" y="424" fill="#40e0ff">use</text>
+      <text x="88" y="424" fill="#e2e8f0">(</text>
+      <text x="96" y="424" fill="#40e0ff">trigger</text>
+      <text x="142" y="424" fill="#e2e8f0">.onBlock({</text>
+      <text x="216" y="424" fill="#94a3b8">every:</text>
+      <text x="260" y="424" fill="#a78bfa">10</text>
+      <text x="272" y="424" fill="#e2e8f0">}))</text>
+
+      <text x="28" y="442" fill="#00cfff" opacity="0.25" font-size="8">09</text>
+      <text x="56" y="442" fill="#e2e8f0">.</text>
+      <text x="64" y="442" fill="#40e0ff">use</text>
+      <text x="88" y="442" fill="#e2e8f0">(</text>
+      <text x="96" y="442" fill="#40e0ff">fetch</text>
+      <text x="132" y="442" fill="#e2e8f0">.chainlink({</text>
+      <text x="218" y="442" fill="#94a3b8">pair:</text>
+      <text x="254" y="442" fill="#fbbf24">'ETH/USD'</text>
+      <text x="314" y="442" fill="#e2e8f0">}))</text>
+
+      <text x="28" y="460" fill="#00cfff" opacity="0.25" font-size="8">10</text>
+      <text x="56" y="460" fill="#e2e8f0">.</text>
+      <text x="64" y="460" fill="#40e0ff">use</text>
+      <text x="88" y="460" fill="#e2e8f0">(</text>
+      <text x="96" y="460" fill="#40e0ff">fetch</text>
+      <text x="132" y="460" fill="#e2e8f0">.uniswap({</text>
+      <text x="210" y="460" fill="#94a3b8">pool:</text>
+      <text x="244" y="460" fill="#fbbf24">'ETH/USDC'</text>
+      <text x="314" y="460" fill="#e2e8f0">, fee:</text>
+      <text x="356" y="460" fill="#a78bfa">500</text>
+      <text x="374" y="460" fill="#e2e8f0">}))</text>
+
+      <!-- agent.analyze block - highlighted -->
+      <rect x="48" y="468" width="548" height="44" rx="4" fill="#00cfff" opacity="0.05" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.2"/>
+      <text x="28" y="482" fill="#00cfff" opacity="0.25" font-size="8">11</text>
+      <text x="56" y="482" fill="#e2e8f0">.</text>
+      <text x="64" y="482" fill="#40e0ff">use</text>
+      <text x="88" y="482" fill="#e2e8f0">(</text>
+      <text x="96" y="482" fill="#40e0ff">agent</text>
+      <text x="136" y="482" fill="#e2e8f0">.analyze({</text>
+      <text x="56" y="499" fill="#94a3b8">    model:</text>
+      <text x="114" y="499" fill="#fbbf24">'nexus-7b'</text>
+      <text x="176" y="499" fill="#e2e8f0">, prompt:</text>
+      <text x="238" y="499" fill="#fbbf24">'Given ETH price data, reply BUY, SELL or HOLD'</text>
+      <text x="56" y="508" fill="#e2e8f0">  }))</text>
+
+      <text x="28" y="528" fill="#00cfff" opacity="0.25" font-size="8">13</text>
+      <text x="56" y="528" fill="#e2e8f0">.</text>
+      <text x="64" y="528" fill="#40e0ff">use</text>
+      <text x="88" y="528" fill="#e2e8f0">(</text>
+      <text x="96" y="528" fill="#40e0ff">emit</text>
+      <text x="130" y="528" fill="#e2e8f0">.webhook({</text>
+      <text x="206" y="528" fill="#94a3b8">url:</text>
+      <text x="230" y="528" fill="#64748b">process.env.WEBHOOK_URL</text>
+      <text x="380" y="528" fill="#e2e8f0">}));</text>
+
+      <text x="28" y="550" fill="#00cfff" opacity="0.25" font-size="8">14</text>
+      <text x="28" y="572" fill="#00cfff" opacity="0.25" font-size="8">15</text>
+      <text x="56" y="572" fill="#94a3b8">await</text>
+      <text x="98" y="572" fill="#40e0ff">pipeline</text>
+      <text x="152" y="572" fill="#e2e8f0">.deploy();</text>
+
+      <!-- Comment output -->
+      <text x="56" y="592" fill="#00cfff" opacity="0.4">// → deployed to Base · 5 steps · listening for blocks</text>
+      <text x="56" y="606" fill="#00cfff" opacity="0.4">// → plugins: chainlink v1.4.0 · uniswap v2.1.3 active</text>
+    </g>
+
+    <!-- ═══════════════════════ BOTTOM CENTER: Stats grid ═══════════════════════ -->
+    <rect x="622" y="274" width="372" height="160" rx="6" fill="url(#cardGrad)" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="622" y="274" width="372" height="32" rx="6" fill="#00cfff" opacity="0.07"/>
+    <circle cx="640" cy="290" r="4.5" fill="#ff5f57"/>
+    <circle cx="656" cy="290" r="4.5" fill="#febc2e"/>
+    <circle cx="672" cy="290" r="4.5" fill="#28c840"/>
+    <text x="706" y="294" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7">network · live stats</text>
+
+    <!-- 4 stat cards in grid -->
+    <rect x="634" y="316" width="158" height="52" rx="6" fill="#00cfff" opacity="0.06" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.2"/>
+    <text x="713" y="338" font-family="'Courier New', monospace" font-size="22" fill="#40e0ff" text-anchor="middle" font-weight="bold" filter="url(#tightGlow)">1,240</text>
+    <text x="713" y="354" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle">PIPELINES LIVE</text>
+    <text x="713" y="364" font-family="monospace" font-size="7.5" fill="#22c55e" text-anchor="middle">↑ +48 today</text>
+
+    <rect x="806" y="316" width="172" height="52" rx="6" fill="#00cfff" opacity="0.06" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.2"/>
+    <text x="892" y="338" font-family="'Courier New', monospace" font-size="22" fill="#40e0ff" text-anchor="middle" font-weight="bold">84</text>
+    <text x="892" y="354" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle">PLUGINS</text>
+    <text x="892" y="364" font-family="monospace" font-size="7.5" fill="#fbbf24" text-anchor="middle">24 certified</text>
+
+    <rect x="634" y="380" width="158" height="42" rx="6" fill="#00cfff" opacity="0.04"/>
+    <text x="713" y="398" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle">$SBE SUPPLY</text>
+    <text x="713" y="414" font-family="'Courier New', monospace" font-size="14" fill="#40e0ff" text-anchor="middle">500M · 3% burn</text>
+
+    <rect x="806" y="380" width="172" height="42" rx="6" fill="#00cfff" opacity="0.04"/>
+    <text x="892" y="398" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.5" text-anchor="middle">AVG LATENCY</text>
+    <text x="892" y="414" font-family="'Courier New', monospace" font-size="14" fill="#40e0ff" text-anchor="middle">340ms · p99 1.2s</text>
+
+    <!-- ═══════════════════════ BOTTOM RIGHT: Execution log + contracts ═══════════════════════ -->
+    <rect x="622" y="448" width="562" height="164" rx="6" fill="url(#cardGrad)" stroke="#00cfff" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="622" y="448" width="562" height="32" rx="6" fill="#00cfff" opacity="0.07"/>
+    <circle cx="640" cy="464" r="4.5" fill="#ff5f57"/>
+    <circle cx="656" cy="464" r="4.5" fill="#febc2e"/>
+    <circle cx="672" cy="464" r="4.5" fill="#28c840"/>
+    <text x="706" y="468" font-family="monospace" font-size="9" fill="#00cfff" opacity="0.7">execution log · live stream</text>
+    <circle cx="1158" cy="464" r="3" fill="#22c55e" filter="url(#tightGlow)"/>
+    <text x="1166" y="468" font-family="monospace" font-size="8" fill="#22c55e">live</text>
+
+    <g font-family="'Courier New', monospace" font-size="9">
+      <text x="634" y="494" fill="#00cfff" opacity="0.3">14:22:07</text>
+      <text x="704" y="494" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="494" fill="#22c55e">✓ block 9,482,847</text>
+      <text x="994" y="494" fill="#94a3b8">ETH/USD: $3,841.20</text>
+
+      <text x="634" y="512" fill="#00cfff" opacity="0.3">14:22:05</text>
+      <text x="704" y="512" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="512" fill="#22c55e">✓ chainlink fetched</text>
+      <text x="994" y="512" fill="#94a3b8">price: $3,841.20</text>
+
+      <text x="634" y="530" fill="#00cfff" opacity="0.3">14:22:04</text>
+      <text x="704" y="530" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="530" fill="#22c55e">✓ agent analyzed</text>
+      <text x="994" y="530" fill="#fbbf24">signal: HOLD</text>
+
+      <text x="634" y="548" fill="#00cfff" opacity="0.3">14:22:03</text>
+      <text x="704" y="548" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="548" fill="#22c55e">✓ webhook sent</text>
+      <text x="994" y="548" fill="#94a3b8">200 OK · 41ms</text>
+
+      <text x="634" y="566" fill="#00cfff" opacity="0.3">14:22:00</text>
+      <text x="704" y="566" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="566" fill="#ff6b6b">✓ $SBE burned</text>
+      <text x="994" y="566" fill="#ff6b6b">−120 SBE 🔥</text>
+
+      <text x="634" y="584" fill="#00cfff" opacity="0.3">14:21:54</text>
+      <text x="704" y="584" fill="#64748b" opacity="0.6">[btc-monitor]</text>
+      <text x="822" y="584" fill="#fbbf24">⏸ idle</text>
+      <text x="994" y="584" fill="#64748b" opacity="0.5">waiting trigger</text>
+
+      <text x="634" y="600" fill="#00cfff" opacity="0.3">14:21:48</text>
+      <text x="704" y="600" fill="#40e0ff">[price-watcher]</text>
+      <text x="822" y="600" fill="#22c55e">✓ block 9,482,837</text>
+      <text x="994" y="600" fill="#94a3b8">ETH/USD: $3,839.80</text>
+    </g>
+
+    <!-- Contracts strip bottom-right (inside log panel) -->
+    <line x1="634" y1="606" x2="1176" y2="606" stroke="#00cfff" stroke-width="0.3" stroke-opacity="0.15"/>
+
+    <!-- Footer -->
+    <rect y="618" width="1200" height="12" fill="#010a10" opacity="0.95"/>
+    <text x="20" y="628" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.3">strobe-sdk · open-source multi-agent pipeline framework · github.com/strobe-sdk · Base · Arb · Op</text>
+    <text x="1050" y="628" font-family="monospace" font-size="8" fill="#00cfff" opacity="0.3">strobe-sdk.xyz</text>
+  </g>
+</svg>
